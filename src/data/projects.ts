@@ -1,6 +1,6 @@
 import type { StaticImageData } from "next/image";
 
-import project3 from "@/assets/proj3.png";
+// import project3 from "@/assets/proj3.png";
 import project11 from "@/assets/proj11.webp";
 import project13 from "@/assets/proj13.webp";
 import project14 from "@/assets/proj14.webp";
@@ -125,34 +125,34 @@ export const projects: ProjectItem[] = [
       ],
     },
   },
-  {
-    slug: "pathfinding-visualizer",
-    image: project3,
-    title: "Pathfinding Visualizer",
-    description:
-      "A Website that visualizes the process of Breadth First Search and how it navigates its way to locate specific nodes in a graph. built with vanilla javascript(no canvas e.t.c).",
-    seoTitle: "Pathfinding Visualizer Case Study | Joshua Ubani-Wokoma",
-    seoDescription:
-      "Case study for a Breadth First Search (BFS) pathfinding visualizer built with vanilla JavaScript, HTML, and CSS without Canvas.",
-    stack: ["Vanilla Javascript", "HTML&CSS", "Algorithms"],
-    site: "https://juszjo.github.io/graph",
-    links: {
-      site: "https://juszjo.github.io/graph",
-      github: "https://github.com/JuszJo/shortest-path",
-    },
-    caseStudy: {
-      role: [
-        "I designed and built the visualizer from scratch using vanilla JavaScript, HTML, and CSS as a solo personal project.",
-      ],
-      technicalDecisions: [
-        "Intentionally avoided HTML canvas and rendered nodes with plain DOM elements to test and sharpen direct DOM manipulation skills.",
-        "Used setTimeout wrapped in Promises to pace and animate each step of the Breadth First Search traversal.",
-      ],
-      outcome: [
-        "Shipped as a live interactive demo on GitHub Pages with the source code open on GitHub.",
-      ],
-    },
-  },
+  // {
+  //   slug: "pathfinding-visualizer",
+  //   image: project3,
+  //   title: "Pathfinding Visualizer",
+  //   description:
+  //     "A Website that visualizes the process of Breadth First Search and how it navigates its way to locate specific nodes in a graph. built with vanilla javascript(no canvas e.t.c).",
+  //   seoTitle: "Pathfinding Visualizer Case Study | Joshua Ubani-Wokoma",
+  //   seoDescription:
+  //     "Case study for a Breadth First Search (BFS) pathfinding visualizer built with vanilla JavaScript, HTML, and CSS without Canvas.",
+  //   stack: ["Vanilla Javascript", "HTML&CSS", "Algorithms"],
+  //   site: "https://juszjo.github.io/graph",
+  //   links: {
+  //     site: "https://juszjo.github.io/graph",
+  //     github: "https://github.com/JuszJo/shortest-path",
+  //   },
+  //   caseStudy: {
+  //     role: [
+  //       "I designed and built the visualizer from scratch using vanilla JavaScript, HTML, and CSS as a solo personal project.",
+  //     ],
+  //     technicalDecisions: [
+  //       "Intentionally avoided HTML canvas and rendered nodes with plain DOM elements to test and sharpen direct DOM manipulation skills.",
+  //       "Used setTimeout wrapped in Promises to pace and animate each step of the Breadth First Search traversal.",
+  //     ],
+  //     outcome: [
+  //       "Shipped as a live interactive demo on GitHub Pages with the source code open on GitHub.",
+  //     ],
+  //   },
+  // },
 ];
 
 export function getProjectBySlug(slug: string): ProjectItem | undefined {
