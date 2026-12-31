@@ -7,7 +7,7 @@ import github from "@/assets/github.png";
 
 export default function Contact() {
   return (
-    <section id="contact-section" className="bg-primary">
+    <section id="contact-section" className="bg-tertiary">
       <div className="mx-auto max-w-[90%] min-[1400px]:max-w-[1300px] py-[4rem] flex flex-col items-center">
         <h2 className="text-white font-medium tracking-tight text-[1.5em] leading-[normal]">
           Say Hello
