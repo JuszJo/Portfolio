@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-export const container = "mx-auto w-[90%] lg:w-[75%] max-w-325";
+export const container = "mx-auto w-[90%] xl:w-[75%]  max-w-325";
 
 export default function Section({ id, title, link, children }: {
   id: string;
