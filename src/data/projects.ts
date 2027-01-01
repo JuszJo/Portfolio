@@ -24,6 +24,7 @@ export interface ProjectItem {
   image: StaticImageData;
   title: string;
   description: string;
+  summary: string;
   seoTitle: string;
   seoDescription: string;
   stack: string[];
@@ -39,6 +40,7 @@ export const projects: ProjectItem[] = [
     title: "Quaga Mobile App",
     description:
       "The Quaga mobile app puts the essentials of property management in your pocket. Manage tenants, mark up maintenance requests, share documents easily and so much more, wherever you are. Developed for Quaga Global LTD.",
+    summary: "Property management on iOS and Android.",
     seoTitle: "Quaga Mobile App Case Study | Joshua Ubani-Wokoma",
     seoDescription:
       "Case study for the Quaga React Native property management mobile app built with Expo, TypeScript, Node.js, and MongoDB.",
@@ -71,6 +73,7 @@ export const projects: ProjectItem[] = [
     title: "Quaga | Web App",
     description:
       "Quaga is a full-featured property management platform built for landlords, property managers, and letting agents. It streamlines rental operations by combining essential tools into a single, easy-to-use web application. Developed for Quaga Global LTD.",
+    summary: "Rental operations for landlords, managers and agents.",
     seoTitle: "Quaga Web App Case Study | Joshua Ubani-Wokoma",
     seoDescription:
       "Case study for the Quaga property management web platform built with React, TypeScript, Node.js, Redis, and MongoDB.",
@@ -101,6 +104,7 @@ export const projects: ProjectItem[] = [
     title: "Purity Healthcare",
     description:
       "Designed and developed a landing page for a health care provider which showcases the services provided, testimonials and contact details.",
+    summary: "Landing page for a health care provider.",
     seoTitle: "Purity Healthcare Case Study | Joshua Ubani-Wokoma",
     seoDescription:
       "Case study for designing and developing the Purity Healthcare landing page with HTML and CSS.",

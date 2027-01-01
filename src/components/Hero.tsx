@@ -9,8 +9,8 @@ export default function Hero() {
     >
       <Navbar />
       <section>
-        <div className="mx-auto max-w-[90%] min-[1400px]:max-w-[1300px] flex flex-col justify-center h-[70vh]">
-          <div className="pl-[7rem] max-[850px]:pl-0">
+        <div className="mx-auto max-w-[90%] min-[1400px]:max-w-325 flex flex-col justify-center h-[70vh]">
+          <div className="pl-28 max-[850px]:pl-0">
             <div>
               <p className="font-mono text-[0.9rem] tracking-wide text-text-opacity leading-[1.7]">
                 Hello, my name is
@@ -21,8 +21,8 @@ export default function Hero() {
               <h2 className="text-text-opacity font-medium tracking-tight text-[3rem] leading-[1.15] max-[700px]:text-[2rem]">
                 A Software Engineer.
               </h2>
-              <p className="max-w-[30rem] mt-[1rem] text-lg text-text-opacity leading-[1.7] max-[850px]:max-w-max max-[800px]:text-[1rem]">
-                I build both web and mobile products that feel straightforward and useful.
+              <p className="max-w-120 mt-4 text-lg text-text-opacity leading-[1.7] max-[850px]:max-w-max max-[800px]:text-[1rem]">
+                I build web and mobile products, including the mobile app and backend behind Quaga, a property management platform.
               </p>
             </div>
             <div className="mt-10 flex flex-wrap items-center gap-3 max-[430px]:flex-col max-[430px]:items-stretch">

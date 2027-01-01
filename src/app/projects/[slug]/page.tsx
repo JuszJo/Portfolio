@@ -96,25 +96,25 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       <Navbar />
 
       <main className="flex-1">
-        <article className="mx-auto max-w-[90%] min-[1400px]:max-w-[1300px] py-[1rem]">
-          <div className="mx-auto max-w-[48rem] text-left">
+        <article className="mx-auto max-w-[90%] min-[1400px]:max-w-325 py-4">
+          <div className="mx-auto max-w-192 text-left">
             <Link
               href="/#projects-section"
-              className="inline-flex items-center gap-[0.5rem] text-[0.9rem] text-text-opacity decoration-secondary underline-offset-4 transition-colors hover:text-white hover:underline"
+              className="inline-flex items-center gap-2 text-[0.9rem] text-text-opacity decoration-secondary underline-offset-4 transition-colors hover:text-white hover:underline"
             >
               <ArrowLeft size={16} stroke="var(--secondary)" />
               Back to Projects
             </Link>
 
-            <header className="mt-[2rem]">
+            <header className="mt-8">
               <p className="font-mono text-[0.9rem] tracking-wide text-secondary leading-[normal]">
                 Case Study
               </p>
-              <h1 className="mt-[0.5rem] text-white font-medium tracking-tight text-4xl leading-[1.1] max-[700px]:text-[2.25rem]">
+              <h1 className="mt-2 text-white font-medium tracking-tight text-4xl leading-[1.1] max-[700px]:text-[2.25rem]">
                 {project.title}
               </h1>
 
-              <div className="mt-[1rem] flex flex-wrap gap-[1rem]">
+              <div className="mt-4 flex flex-wrap gap-4">
                 {project.stack.map((item) => (
                   <span
                     key={item}
@@ -125,7 +125,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 ))}
               </div>
 
-              <div className="mt-[1.25rem] flex flex-wrap items-center gap-[0.75rem] font-mono text-sm">
+              <div className="mt-5 flex flex-wrap items-center gap-3 font-mono text-sm">
                 <a
                   href={project.site}
                   target="_blank"
@@ -170,7 +170,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               </div>
             </header>
 
-            <div className="mt-[2.5rem] w-full aspect-[4/3] rounded-[8px] overflow-hidden">
+            <div className="mt-10 w-full aspect-[4/3] rounded-lg overflow-hidden">
               <Image
                 src={project.image}
                 alt={project.title}
@@ -180,17 +180,17 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               />
             </div>
 
-            <p className="mt-[2.5rem] text-base text-text-opacity leading-[2] max-[800px]:text-[1rem]">
+            <p className="mt-10 text-base text-text-opacity leading-[2] max-[800px]:text-[1rem]">
               {project.description}
             </p>
 
-            <div className="mt-[3rem] flex flex-col gap-[2.5rem]">
+            <div className="mt-12 flex flex-col gap-10">
               {project.caseStudy.problem && project.caseStudy.problem.length > 0 && (
                 <section>
                   <h2 className="text-white font-medium tracking-tight text-[1.5rem] leading-[normal]">
                     The Problem
                   </h2>
-                  <div className="mt-[0.75rem] flex flex-col gap-4">
+                  <div className="mt-3 flex flex-col gap-4">
                     {project.caseStudy.problem.map((paragraph, index) => (
                       <p
                         key={index}
@@ -207,7 +207,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 <h2 className="text-white font-medium tracking-tight text-[1.5rem] leading-[normal]">
                   My Role
                 </h2>
-                <div className="mt-[0.75rem] flex flex-col gap-4">
+                <div className="mt-3 flex flex-col gap-4">
                   {project.caseStudy.role.map((paragraph, index) => (
                     <p
                       key={index}
@@ -223,7 +223,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 <h2 className="text-white font-medium tracking-tight text-[1.5rem] leading-[normal]">
                   Key Technical Decisions
                 </h2>
-                <ul className="mt-[0.75rem] flex flex-col gap-[0.75rem] list-disc pl-[1.25rem]">
+                <ul className="mt-3 flex flex-col gap-3 list-disc pl-5">
                   {project.caseStudy.technicalDecisions.map((decision, index) => (
                     <li
                       key={index}
@@ -239,7 +239,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 <h2 className="text-white font-medium tracking-tight text-[1.5rem] leading-[normal]">
                   Outcome
                 </h2>
-                <div className="mt-[0.75rem] flex flex-col gap-4">
+                <div className="mt-3 flex flex-col gap-4">
                   {project.caseStudy.outcome.map((paragraph, index) => (
                     <p
                       key={index}
@@ -255,7 +255,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         </article>
       </main>
 
-      <footer className="pt-[0.25rem] pb-[0.75rem] bg-tertiary text-center">
+      <footer className="pt-1 pb-3 text-center">
         <div>
           <p className="text-[0.75rem] text-text-opacity-2">
             Designed and Built by Joshua Ubani-Wokoma
