@@ -22,7 +22,7 @@ export default function Hero() {
                 A Software Engineer.
               </h2>
               <p className="max-w-120 mt-4 text-lg text-text-opacity leading-[1.7] max-[850px]:max-w-max max-[800px]:text-[1rem]">
-                I build web and mobile products, including the mobile app and backend behind Quaga, a property management platform.
+                I build distributed systems, web and mobile services.
               </p>
             </div>
             <div className="mt-10 flex flex-wrap items-center gap-3 max-[430px]:flex-col max-[430px]:items-stretch">
