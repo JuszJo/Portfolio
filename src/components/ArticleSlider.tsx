@@ -7,6 +7,7 @@ export type Article = {
   image: string | null;
   imageAlt: string;
   url: string;
+  tags?: (string | { title: string })[] | null;
 };
 
 function formatDate(date: string) {
@@ -37,6 +38,18 @@ export default function ArticleSlider({ articles }: { articles: Article[] }) {
             <p className="mt-2 line-clamp-2 max-w-[65ch] leading-relaxed text-text-opacity-2">
               {article.description}
             </p>
+            {article.tags && article.tags.length > 0 && (
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {article.tags.map((tag) => {
+                  const name = typeof tag === "string" ? tag : tag.title;
+                  return (
+                    <li key={name} className="rounded-full border border-white/15 px-3 py-1 text-xs text-text-opacity-2">
+                      {name}
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
           </div>
           {article.image && (
             <div className="relative size-24 shrink-0 overflow-hidden rounded-lg sm:h-32 sm:w-48">
