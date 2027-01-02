@@ -70,7 +70,7 @@ export const projects: ProjectItem[] = [
   {
     slug: "quaga-web",
     image: project11,
-    title: "Quaga | Web App",
+    title: "Quaga Web App",
     description:
       "Quaga is a full-featured property management platform built for landlords, property managers, and letting agents. It streamlines rental operations by combining essential tools into a single, easy-to-use web application. Developed for Quaga Global LTD.",
     summary: "Rental operations for landlords, managers and agents.",

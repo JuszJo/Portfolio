@@ -23,7 +23,7 @@ export default function Card({ href, external, image, title, description, meta, 
       <div className="relative">
         <h3 className="line-clamp-2 text-lg font-medium text-text-opacity">{title}</h3>
         <p className="line-clamp-2 pt-1 text-sm text-text-opacity-2">{description}</p>
-        <p className={`pt-2 text-xs text-text-opacity-2 ${mono ? "font-mono" : ""}`}>{meta}</p>
+        {/* <p className={`pt-2 text-xs text-text-opacity-2 ${mono ? "font-mono" : ""}`}>{meta}</p> */}
       </div>
       <span className="absolute inset-0 rounded-lg ring-2 ring-inset ring-secondary opacity-0 group-focus-visible:opacity-100" />
     </Link>
